@@ -143,17 +143,20 @@
           return '<article class="glass r28 case"><div class="stack g8"><span style="font-size:22px;font-weight:600">' + esc(k.title) + '</span>' +
             '<span class="muted" style="font-size:17px;line-height:1.5">' + esc(k.hook) + '</span></div>' +
             '<img class="shot" src="' + k.img + '" alt="' + esc(k.alt) + '" loading="lazy">' +
-            '<div class="trio">' + mini(t.lProblem, k.p) + mini(t.lSolution, k.s) + mini(t.lResult, k.r, true) + '</div></article>';
+            '<div class="trio">' + mini(t.lProblem, k.p) + mini(t.lSolution, k.s) + mini(t.lResult, k.r, true) + '</div>' +
+            '<a class="btn" href="' + k.link + '" target="_blank" rel="noopener">' + esc(t.notionLink) + ' ↗</a></article>';
         }).join('') + '</section>';
     }
     var others = c.others.map(function (o) {
       return '<article class="glass r22 other"><img src="' + o.img + '" alt="' + esc(o.alt) + '" loading="lazy">' +
         '<div class="stack g8" style="padding:0 8px 10px"><span style="font-size:19px;font-weight:600">' + esc(o.title) + '</span>' +
-        '<span class="muted" style="font-size:15px;line-height:1.5">' + esc(o.hook) + '</span><p class="tx" style="font-size:15px">' + esc(o.text) + '</p></div></article>';
+        '<span class="muted" style="font-size:15px;line-height:1.5">' + esc(o.hook) + '</span><p class="tx" style="font-size:15px">' + esc(o.text) + '</p>' +
+        '<a class="btn ghost" style="margin-top:6px" href="' + o.link + '" target="_blank" rel="noopener">' + esc(t.notionLink) + ' ↗</a></div></article>';
     }).join('');
     return '<main class="screen mt stack g64"><h2 class="h2">' + esc(t.notionTitle) + '</h2>' +
       group('01', 'CRMs', c.crms) + group('02', state.lang === 'es' ? 'Finanzas' : 'Finances', c.fin) +
-      '<section class="stack g24"><div class="row-title"><span class="lab">03</span><h3 class="h3">' + esc(t.n3Title) + '</h3></div><div class="trio">' + others + '</div></section></main>';
+      '<section class="stack g24"><div class="row-title"><span class="lab">03</span><h3 class="h3">' + esc(t.n3Title) + '</h3></div><div class="trio">' + others + '</div></section>' +
+      '<a class="btn" href="https://app.notion.com/p/Proyectos-3f70729210af8089b843f7a1bfa21aa9" target="_blank" rel="noopener">' + esc(t.allNotion) + ' ↗</a></main>';
   }
   function vSheets(t, c) {
     return '<main class="screen mt stack g64"><h2 class="h2">' + esc(t.sheetsTitle) + '</h2>' +

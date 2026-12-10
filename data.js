@@ -38,7 +38,7 @@
         s2p: '[El problema: qué pasaba antes del sistema]',
         s2h: 'El botón "Guardar pedido" valida stock y duplicados, registra la venta y recalcula el inventario.',
         s2s: 'No se vende lo que no hay y la gerente decide qué pautar según stock y ventas.',
-        code: 'Ver el código en Notion', sheetLink: 'Ver hoja de ejemplo',
+        code: 'Ver el código en Notion', notionLink: 'Ver en Notion', allNotion: 'Ver todos los proyectos en Notion', sheetLink: 'Ver hoja de ejemplo',
         w1Title: 'Página web de Areia', w2Title: 'Portafolio de Areia', w3Title: 'Este portafolio',
         phIdea: '[La idea]', w1Idea: "Tienes 3 segundos para que te elijan. La página se construyó para ganarlos: captar la atención de inmediato con principios de propaganda, experiencia de usuario y retención.", w1Structure: "Rápida e intuitiva. Primero nombra el problema que el visitante ya siente, después muestra la solución, y el siguiente paso siempre está a la vista: \"Quiero mi propuesta\".", w1Why: "Porque nadie lee una web completa: la recorre. Si no se reconoce en el problema, se va. Si se reconoce y no sabe qué hacer, también.", w2Idea: "\"No te lo contamos. Te lo mostramos.\" Un portafolio que se recorre como estamos acostumbrados: deslizando. Al cerebro le cuesta menos seguir, y se queda.", w2Structure: "Piezas alternadas para no aburrir: diseño, automatización y datos, con resultados reales como las 584 conversaciones que una campaña de Meta generó en 30 días. Cada pieza lleva a pensar \"esto es lo que yo necesito\". Al final, un regalo para escoger.", w2Why: "Percibíamos una necesidad, pero la urgencia del cliente podía ser otra. Por eso no mandamos un regalo sin más: le dimos a escoger entre un reel editado, un plan para su campaña de Meta o una plantilla de Notion.", makeNote: "Detrás del diseño, todo está conectado con Make: cuando alguien deja sus datos, llegan a Google Sheets y al mismo tiempo se envía un mensaje por WhatsApp. Ningún interesado se queda esperando.", phStructure: '[La estructura]', phWhy: '[El porqué]',
         w3Idea: 'Un portafolio sobrio, en vidrio y en blanco y negro, donde cada sección se abre en su propia página.',
@@ -91,7 +91,7 @@
         s2p: '[The problem: what happened before the system]',
         s2h: 'The "Save order" button checks stock and duplicates, logs the sale and recalculates inventory.',
         s2s: "Nothing is sold that isn't in stock, and the manager decides what to advertise based on stock and sales.",
-        code: 'See the code in Notion', sheetLink: 'Open sample sheet',
+        code: 'See the code in Notion', notionLink: 'View in Notion', allNotion: 'See all projects in Notion', sheetLink: 'Open sample sheet',
         w1Title: 'Areia website', w2Title: 'Areia portfolio', w3Title: 'This portfolio',
         phIdea: '[The idea]', w1Idea: "You have 3 seconds to be chosen. The page was built to win them: grab attention instantly using principles of propaganda, user experience and retention.", w1Structure: "Fast and intuitive. First it names the problem the visitor already feels, then shows the solution, and the next step is always in sight: \"I want my proposal\".", w1Why: "Because no one reads a whole website: they scan it. If they don't see themselves in the problem, they leave. If they do and don't know what to do next, they leave too.", w2Idea: "\"We don't tell you. We show you.\" A portfolio you browse the way we're used to: scrolling. It's easier for the brain to keep going, so it stays.", w2Structure: "Alternating pieces so it never gets boring: design, automation and data, with real results like the 584 conversations a Meta campaign generated in 30 days. Each piece leads to \"this is what I need\". At the end, a gift to choose.", w2Why: "We saw a need, but the client's urgency could be different. So instead of just sending a gift, we let them choose: an edited reel, a plan for their Meta campaign or a Notion template.", makeNote: "Behind the design, everything is connected with Make: when someone leaves their details, they go to Google Sheets and a WhatsApp message is sent at the same time. No lead is left waiting.", phStructure: '[The structure]', phWhy: '[The why]',
         w3Idea: 'A sober portfolio in glass and black and white, where each section opens on its own page.',
@@ -118,7 +118,7 @@
   "crms": [
    {
     "title": "CRM Clientes",
-    "img": IMG.crmClientes,
+    "img": IMG.crmClientes, "link": "https://app.notion.com/p/41c0729210af802d9c7cf979d637df42",
     "alt": "Captura del CRM Clientes en Notion",
     "hook": "Las campañas traían mensajes. Pero nadie sabía cuáles terminaban en venta.",
     "p": "Los leads llegaban por DM y se perdían en el chat. Nadie sabía quién escribía, cuándo, ni cómo volver a encontrarlo. Cada campaña nueva se lanzaba a ciegas.",
@@ -127,7 +127,7 @@
    },
    {
     "title": "Gestión B2B",
-    "img": "IMG.crmB2B",
+    "img": IMG.crmB2B, "link": "https://app.notion.com/p/41c0729210af80a7be13f59f6773ca39",
     "alt": "Captura del CRM de gestión B2B en Notion",
     "hook": "Más de $2,000 al mes en facturas… escondidas entre chats de WhatsApp.",
     "p": "Muchas empresas pequeñas que, juntas, sumaban más de $2,000 al mes, cada una con su propia fecha para recibir facturas. El buscador eran los contactos de WhatsApp y un Excel que ya no daba más.",
@@ -138,7 +138,7 @@
   "fin": [
    {
     "title": "Finanzas empresariales",
-    "img": IMG.finEmpresa,
+    "img": IMG.finEmpresa, "link": "https://app.notion.com/p/42f0729210af8040847ee7c266eb5856",
     "alt": "Captura de finanzas empresariales en Notion",
     "hook": "Facturaban todos los meses. Pero nadie podía decir cuánto quedaba.",
     "p": "Dos empresas sin claridad de cuánto entraba ni cuánto se gastaba. Los servicios cobrados en dos pagos perdían de vista el segundo, y todo vivía en un Excel sin historial para planear el año siguiente.",
@@ -147,7 +147,7 @@
    },
    {
     "title": "Finanzas personales",
-    "img": IMG.finPersonal,
+    "img": IMG.finPersonal, "link": "https://app.notion.com/p/3f70729210af808c8f33e826b51118ee",
     "alt": "Captura de finanzas personales en Notion",
     "hook": "El dinero llegaba. Y a fin de mes, no sabía a dónde se había ido.",
     "p": "Sin registro, ahorrar era una intención, no un plan. Siempre quedaba para \"el mes que viene\".",
@@ -158,21 +158,21 @@
   "others": [
    {
     "title": "Calendario de contenido",
-    "img": IMG.calendario,
+    "img": IMG.calendario, "link": "https://app.notion.com/p/42f0729210af80cba960d27d063a16db",
     "alt": "Captura del calendario de contenido en Notion",
     "hook": "Publicar sin saber qué contenido trae clientes.",
     "text": "Las ideas vivían en el celular y las aprobaciones se perdían en chats. Ahora cada pieza llega con su copy, se aprueba y queda programada, con el registro de qué hook y qué formato hacen que la gente escriba."
    },
    {
     "title": "Entrenamiento",
-    "img": IMG.entrenamiento,
+    "img": IMG.entrenamiento, "link": "https://app.notion.com/p/42f0729210af80998db9ce756cff350b",
     "alt": "Captura del plan de entrenamiento en Notion",
     "hook": "La rutina perfecta no sirve si se abandona en la segunda semana.",
     "text": "Un entrenador quería constancia sin perseguir a su entrenado por mensaje. Lo diseñé todo desde quien entrena: casillas diarias, accesos rápidos y fotos de motivación. Marcar el día se volvió un pequeño gusto."
    },
    {
     "title": "Programa de inglés",
-    "img": IMG.ingles,
+    "img": IMG.ingles, "link": "https://app.notion.com/p/42f0729210af8075ae5ec7f44a785622",
     "alt": "Captura del programa de inglés en Notion",
     "hook": "Meses estudiando inglés y siempre la misma sensación: no avanzo.",
     "text": "Sin método ni forma de medir, cada semana era empezar de cero. Armé metas diarias de vocabulario, lectura, escucha y habla, con el material a un clic. Estudiar dejó de ser una promesa de lunes."
@@ -209,7 +209,7 @@
   "crms": [
    {
     "title": "Client CRM",
-    "img": IMG.crmClientes,
+    "img": IMG.crmClientes, "link": "https://app.notion.com/p/41c0729210af802d9c7cf979d637df42",
     "alt": "Screenshot of the Client CRM in Notion",
     "hook": "Campaigns brought in messages. But no one knew which ones ended in a sale.",
     "p": "Leads arrived by DM and got lost in the chat. No one knew who wrote, when, or how to find them again. Every new campaign was launched blind.",
@@ -218,7 +218,7 @@
    },
    {
     "title": "B2B management",
-    "img": "IMG.crmB2B",
+    "img": IMG.crmB2B, "link": "https://app.notion.com/p/41c0729210af80a7be13f59f6773ca39",
     "alt": "Screenshot of the B2B management CRM in Notion",
     "hook": "Over $2,000 a month in invoices… hidden in WhatsApp chats.",
     "p": "Many small companies that together added up to over $2,000 a month, each with its own date to receive invoices. The search tool was WhatsApp contacts and an Excel file that could no longer keep up.",
@@ -229,7 +229,7 @@
   "fin": [
    {
     "title": "Business finances",
-    "img": IMG.finEmpresa,
+    "img": IMG.finEmpresa, "link": "https://app.notion.com/p/42f0729210af8040847ee7c266eb5856",
     "alt": "Screenshot of business finances in Notion",
     "hook": "They invoiced every month. But no one could say how much was left.",
     "p": "Two companies unsure how much came in or went out. With services paid in two installments, the second one got lost, and everything lived in an Excel file with no history to plan the next year.",
@@ -238,7 +238,7 @@
    },
    {
     "title": "Personal finances",
-    "img": IMG.finPersonal,
+    "img": IMG.finPersonal, "link": "https://app.notion.com/p/3f70729210af808c8f33e826b51118ee",
     "alt": "Screenshot of personal finances in Notion",
     "hook": "The money came in. And by the end of the month, I didn’t know where it went.",
     "p": "Without records, saving was an intention, not a plan. It was always \"next month\".",
@@ -249,21 +249,21 @@
   "others": [
    {
     "title": "Content calendar",
-    "img": IMG.calendario,
+    "img": IMG.calendario, "link": "https://app.notion.com/p/42f0729210af80cba960d27d063a16db",
     "alt": "Screenshot of the content calendar in Notion",
     "hook": "Posting without knowing which content brings in clients.",
     "text": "Ideas lived on the phone and approvals got lost in chats. Now every piece arrives with its copy, gets approved and is scheduled, with a record of which hook and format make people reach out."
    },
    {
     "title": "Training",
-    "img": IMG.entrenamiento,
+    "img": IMG.entrenamiento, "link": "https://app.notion.com/p/42f0729210af80998db9ce756cff350b",
     "alt": "Screenshot of the training plan in Notion",
     "hook": "The perfect routine is useless if it’s dropped in week two.",
     "text": "A coach wanted consistency without chasing his client by message. I designed everything from the trainee’s side: daily checkboxes, quick links and motivation photos. Checking off the day became a small pleasure."
    },
    {
     "title": "English program",
-    "img": IMG.ingles,
+    "img": IMG.ingles, "link": "https://app.notion.com/p/42f0729210af8075ae5ec7f44a785622",
     "alt": "Screenshot of the English program in Notion",
     "hook": "Months studying English and always the same feeling: I’m not improving.",
     "text": "With no method or way to measure, every week started from zero. I set daily goals for vocabulary, reading, listening and speaking, with all the material one click away. Studying stopped being a Monday promise."
