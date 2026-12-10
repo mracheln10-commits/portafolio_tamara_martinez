@@ -130,7 +130,7 @@
         '<span style="display:flex;justify-content:flex-end">' + ARROW + '</span></button>';
     }
     return '<main class="screen mt"><h2 class="h2" style="margin-bottom:28px">' + esc(t.portfolio) + '</h2><div class="trio">' +
-      cat('notion', t.ex7, 'Notion', t.notionDesc) + cat('sheets', t.ex2, 'Google Sheets', t.sheetsDesc) + cat('web', t.ex2, t.webTitle, t.webDesc) +
+      cat('notion', t.ex7, 'Notion', t.notionDesc) + cat('sheets', t.ex2, 'Google Sheets', t.sheetsDesc) + cat('web', t.ex3, t.webTitle, t.webDesc) +
       '</div></main>';
   }
   function mini(label, text, result) {
@@ -183,7 +183,10 @@
       '<section class="stack g20"><span class="lab">02</span><h3 class="h3">' + esc(t.w2Title) + '</h3>' +
       '<div class="duo" style="align-items:center"><img src="assets/img/areia-portafolio.png" alt="Portada del portafolio de Areia" loading="lazy" style="width:min(100%,360px);justify-self:center;display:block;border-radius:28px;border:1px solid rgba(255,255,255,.1)">' +
       '<div class="stack g16">' + glassMini(t.lIdea, t.w2Idea) + glassMini(t.lStructure, t.w2Structure) + glassMini(t.lWhy, t.w2Why) +
-      '<a class="btn" href="https://areia-web.vercel.app/portafolio/" target="_blank" rel="noopener">' + esc(t.visit) + ' ↗</a></div></div></section></main>';
+      '<a class="btn" href="https://areia-web.vercel.app/portafolio/" target="_blank" rel="noopener">' + esc(t.visit) + ' ↗</a></div></div></section>' +
+      '<section class="stack g20"><span class="lab">03</span><h3 class="h3">' + esc(t.w3Title) + '</h3>' +
+      '<img class="shot" style="border-radius:22px" src="assets/img/este-portafolio.png" alt="Inicio de este portafolio" loading="lazy">' +
+      '<div class="stack g8" style="max-width:760px"><span style="font-size:22px;font-weight:600">' + esc(t.w3Hook) + '</span><p class="tx muted">' + esc(t.w3Text) + '</p></div></section></main>';
   }
   function catNav(t) {
     var i = CATS.indexOf(state.screen);
