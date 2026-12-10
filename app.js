@@ -177,6 +177,7 @@
       '<section class="stack g20"><span class="lab">01</span><h3 class="h3">' + esc(t.w1Title) + '</h3>' +
       '<img class="shot" style="border-radius:22px" src="assets/img/areia-web.png" alt="Inicio de la página web de Areia" loading="lazy">' +
       '<div class="trio">' + glassMini(t.lIdea, t.w1Idea) + glassMini(t.lStructure, t.w1Structure) + glassMini(t.lWhy, t.w1Why) + '</div>' +
+      '<p class="tx" style="max-width:760px">' + esc(t.w1Pages) + '</p>' +
       '<p class="tx muted" style="max-width:760px">' + esc(t.makeNote) + '</p>' +
       '<a class="btn" href="https://areia-web.vercel.app/" target="_blank" rel="noopener">' + esc(t.visit) + ' ↗</a></section>' +
       '<section class="stack g20"><span class="lab">02</span><h3 class="h3">' + esc(t.w2Title) + '</h3>' +
