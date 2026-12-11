@@ -111,7 +111,7 @@
     var reviews = [
       [t.r1, 'Margarita Prado', 'International Polygraph Center'],
       [t.r2, 'Beatriz Quintero', 'ELS Language Center'],
-      [t.r3, 'Erwing Ordoñez', 'Ez Play']
+      [t.r3, 'Santiago Ruiz', 'Total Education Program']
     ].map(function (r) {
       return '<figure class="glass r28 card stack g20" style="justify-content:space-between"><blockquote>“' + esc(r[0]) + '”</blockquote>' +
         '<figcaption class="stack" style="gap:4px"><span style="font-size:15px;font-weight:600">' + esc(r[1]) + '</span><span class="muted" style="font-size:13px">' + esc(r[2]) + '</span></figcaption></figure>';
